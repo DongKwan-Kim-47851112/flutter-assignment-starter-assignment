@@ -1,11 +1,11 @@
-# 📈 Naver Stock Watchlist App (Flutter 과제)
+# Naver Stock Watchlist App (Flutter 과제)
 
 국내 주식 데이터를 **Naver API 기반으로 연동**하여  
 검색 → 관심종목 → 날짜별 시세 → 상세 차트까지 연결되는 Flutter 앱을 구현한 과제입니다.
 
 ---
 
-# 🧩 과제 구조
+# 과제 구조
 
 이 과제는 크게 3가지 핵심 영역으로 구성됩니다.
 
@@ -17,7 +17,7 @@
 
 ---
 
-# 🚀 전체 진행 흐름
+# 전체 진행 흐름
 
 초기 테스트 실행 시 대부분 실패 상태에서 시작하며,  
 `TODO (assignment)` 기준으로 순차적으로 구현하는 방식입니다.
@@ -25,7 +25,7 @@
 
 ---
 
-# 1 DTO 파싱 (데이터 구조 설계)
+# 1. DTO 파싱 (데이터 구조 설계)
 
 📁 `lib/features/watchlist/data/dtos/naver_stock_dtos.dart`
 
@@ -53,7 +53,7 @@
 
 ---
 
-# 2 Naver API Client 구현
+# 2. Naver API Client 구현
 
 📁 `lib/features/watchlist/data/clients/naver_domestic_stock_client.dart`
 
@@ -97,7 +97,7 @@ Naver API 3종 + HTML API 1종을 직접 처리하도록 구현했습니다.
 
 ---
 
-# 3 Repository (앱 모델 변환 레이어)
+# 3. Repository (앱 모델 변환 레이어)
 
 📁 `lib/features/watchlist/data/repositories/naver_watchlist_repository.dart`
 
@@ -136,7 +136,7 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 ---
 
-# 4 검색 UI (Figma 구현)
+# 4. 검색 UI (Figma 구현)
 
 📁 `search_result_row.dart / search_toast.dart`
 
@@ -158,7 +158,7 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 ---
 
-# 5 상태 관리 (Riverpod)
+# 5. 상태 관리 (Riverpod)
 
 📁 `search_controller.dart`
 
@@ -179,7 +179,7 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 ---
 
-# 6 날짜 선택 바텀시트
+# 6. 날짜 선택 바텀시트
 
 📁 `watchlist_date_bottom_sheet.dart`
 
@@ -191,7 +191,7 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 ---
 
-# 7 날짜 변경 → 전체 동기화
+# 7. 날짜 변경 → 전체 동기화
 
 📁 `watchlist_screen.dart`
 
@@ -205,8 +205,8 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 # 🧪 테스트 결과
 
-PS flutter test
-00:42 +53: All tests passed!
-PS flutter analyze
-Analyzing flutter-assignment-starter-assignment...
+- PS flutter test
+- 00:42 +53: All tests passed!
+- PS flutter analyze
+- Analyzing flutter-assignment-starter-assignment...
 No issues found! (ran in 30.5s)
