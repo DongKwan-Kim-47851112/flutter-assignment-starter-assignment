@@ -26,6 +26,8 @@
 flutter pub get
 flutter test
 
+---
+
 # 1️⃣ DTO 파싱 (데이터 구조 설계)
 
 📁 `lib/features/watchlist/data/dtos/naver_stock_dtos.dart`
