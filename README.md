@@ -28,7 +28,7 @@ flutter test
 
 ---
 
-# 1️⃣ DTO 파싱 (데이터 구조 설계)
+# 1 DTO 파싱 (데이터 구조 설계)
 
 📁 `lib/features/watchlist/data/dtos/naver_stock_dtos.dart`
 
@@ -56,7 +56,7 @@ flutter test
 
 ---
 
-# 2️⃣ Naver API Client 구현
+# 2 Naver API Client 구현
 
 📁 `lib/features/watchlist/data/clients/naver_domestic_stock_client.dart`
 
@@ -100,7 +100,7 @@ Naver API 3종 + HTML API 1종을 직접 처리하도록 구현했습니다.
 
 ---
 
-# 3️⃣ Repository (앱 모델 변환 레이어)
+# 3 Repository (앱 모델 변환 레이어)
 
 📁 `lib/features/watchlist/data/repositories/naver_watchlist_repository.dart`
 
@@ -139,7 +139,7 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 ---
 
-# 4️⃣ 검색 UI (Figma 구현)
+# 4 검색 UI (Figma 구현)
 
 📁 `search_result_row.dart / search_toast.dart`
 
@@ -161,7 +161,7 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 ---
 
-# 5️⃣ 상태 관리 (Riverpod)
+# 5 상태 관리 (Riverpod)
 
 📁 `search_controller.dart`
 
@@ -182,7 +182,7 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 ---
 
-# 6️⃣ 날짜 선택 바텀시트
+# 6 날짜 선택 바텀시트
 
 📁 `watchlist_date_bottom_sheet.dart`
 
@@ -194,7 +194,7 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 ---
 
-# 7️⃣ 날짜 변경 → 전체 동기화
+# 7 날짜 변경 → 전체 동기화
 
 📁 `watchlist_screen.dart`
 
@@ -208,6 +208,4 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 # 🧪 테스트 결과
 
-```bash
-flutter test
-flutter analyze
+<img width="617" height="263" alt="image" src="https://github.com/user-attachments/assets/4f27a001-3ed9-490a-9ded-60c83246614b" />
