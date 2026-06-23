@@ -22,9 +22,6 @@
 초기 테스트 실행 시 대부분 실패 상태에서 시작하며,  
 `TODO (assignment)` 기준으로 순차적으로 구현하는 방식입니다.
 
-```bash
-flutter pub get
-flutter test
 
 ---
 
@@ -208,4 +205,8 @@ Client + DTO를 실제 앱에서 사용하는 모델로 변환하는 계층입�
 
 # 🧪 테스트 결과
 
-<img width="617" height="263" alt="image" src="https://github.com/user-attachments/assets/4f27a001-3ed9-490a-9ded-60c83246614b" />
+PS flutter test
+00:42 +53: All tests passed!
+PS flutter analyze
+Analyzing flutter-assignment-starter-assignment...
+No issues found! (ran in 30.5s)
